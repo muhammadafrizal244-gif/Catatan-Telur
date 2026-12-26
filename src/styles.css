@@ -50,3 +50,6 @@ th:first-child,td:first-child{text-align:left}
 .chips{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .legend{margin:0 0 10px}.cap{margin:8px 0 2px;font-weight:600}
 .item.blk{display:block}.between{display:flex;justify-content:space-between}
+.logo{border-radius:22%;display:block}
+.big-logo{margin:0 0 10px;border-radius:20px}
+.brand{display:flex;align-items:center;gap:10px;margin:0}

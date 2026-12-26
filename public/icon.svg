@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#2f6b4f"/>
+  <circle cx="256" cy="256" r="236" fill="#3a7d5d"/>
+  <g transform="translate(256 262) scale(.82) translate(-256 -262)">
+    <!-- tail -->
+    <path d="M352 262 C400 238 432 190 420 140 C452 176 458 236 420 292 Z" fill="#e8c98b"/>
+    <path d="M356 280 C410 276 446 252 462 214 C470 262 440 314 380 326 Z" fill="#f1dfb5"/>
+    <!-- legs -->
+    <path d="M226 384 V432 M214 436 H240 M286 384 V432 M274 436 H300" stroke="#f2a20a" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <!-- body -->
+    <ellipse cx="254" cy="300" rx="136" ry="102" fill="#fff6e0"/>
+    <!-- neck + head -->
+    <path d="M118 300 C112 240 128 206 160 190 L215 232 C196 262 196 288 210 318 Z" fill="#fff6e0"/>
+    <circle cx="164" cy="190" r="50" fill="#fff6e0"/>
+    <!-- comb, beak, wattle, eye -->
+    <circle cx="146" cy="142" r="17" fill="#d9442e"/><circle cx="170" cy="134" r="19" fill="#d9442e"/><circle cx="194" cy="146" r="16" fill="#d9442e"/>
+    <path d="M118 188 L78 206 L120 222 Z" fill="#f2a20a"/>
+    <ellipse cx="136" cy="238" rx="10" ry="16" fill="#d9442e"/>
+    <circle cx="150" cy="182" r="7" fill="#1d2a22"/><circle cx="152" cy="180" r="2.2" fill="#fff"/>
+    <!-- wing -->
+    <path d="M200 296 C220 252 300 244 352 276 C340 330 270 350 224 334 C208 326 202 312 200 296 Z" fill="#f1dfb5"/>
+    <path d="M232 300 C262 284 300 284 328 298 M240 322 C268 312 298 312 322 320" stroke="#e0c58f" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <!-- eggs -->
+    <g transform="translate(318 408)"><path d="M0 -52 C34 -52 50 -6 50 20 C50 48 30 64 0 64 C-30 64 -50 48 -50 20 C-50 -6 -34 -52 0 -52 Z" fill="#fffdf4"/><path d="M14 -40 C36 -30 42 -2 40 22 C48 -2 38 -34 14 -40 Z" fill="#efe6cf"/></g>
+    <g transform="translate(396 428) scale(.8)"><path d="M0 -52 C34 -52 50 -6 50 20 C50 48 30 64 0 64 C-30 64 -50 48 -50 20 C-50 -6 -34 -52 0 -52 Z" fill="#f1cd97"/><path d="M14 -40 C36 -30 42 -2 40 22 C48 -2 38 -34 14 -40 Z" fill="#dfb577"/></g>
+  </g>
+</svg>

@@ -13,6 +13,7 @@ export default function Login() {
   return (
     <main>
       <form className="card" onSubmit={submit}>
+        <img className="logo big-logo" src="/icon.svg" alt="" width="80" height="80" />
         <h1>Catatan Telur</h1>
         <p className="mu">Masuk untuk mencatat telur, stok, dan penjualan.</p>
         {err && <div className="msg err" role="alert">{err}</div>}

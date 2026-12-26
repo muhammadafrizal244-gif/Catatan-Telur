@@ -43,7 +43,7 @@ export default function App() {
   return (
     <>
       <header>
-        <h1>Catatan Telur</h1>
+        <h1 className="brand"><img className="logo" src="/icon.svg" alt="" width="32" height="32" />Catatan Telur</h1>
         <button className="sm alt" onClick={() => supabase.auth.signOut()}>{owner ? 'Pemilik' : 'Pekerja'}: Keluar</button>
       </header>
       <main>
